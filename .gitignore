@@ -1,0 +1,17 @@
+/target/
+**/target/
+
+.DS_Store
+
+/benchmark-results/
+
+*.profraw
+*.profdata
+perf.data*
+flamegraph.svg
+
+.venv/
+__pycache__/
+
+
+AGENTS.md
